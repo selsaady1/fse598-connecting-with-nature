@@ -4,6 +4,8 @@
 
 ![Microsoft Word (.docx)](https://img.shields.io/badge/Microsoft_Word_%28.docx%29-0a7?style=flat-square) ![Academic writing and literature review](https://img.shields.io/badge/Academic_writing_and_literature_review-0a7?style=flat-square) ![APA-style citation](https://img.shields.io/badge/APA--style_citation-0a7?style=flat-square) 
 
+![Connecting with Nature — Literature Review](images/diagram.png)
+
 ### 🌐 Live project page → **https://selsaady1.github.io/fse598-connecting-with-nature/**
 
 ## Overview
@@ -26,6 +28,7 @@ Built iteratively through the course's staged assignment sequence, moving from a
 ## Repository Structure
 ```
 .gitignore
+.nojekyll
 LICENSE
 README.md
 docs/Draft_of_Annotated_Bibliography _Assignment3.docx
@@ -34,6 +37,9 @@ docs/Introductory_Paragraph_Thesis Statement_Assignment2.docx
 docs/Outline_Final_Essay _Assignment4.docx
 docs/Paper_Rough_Draft_Elsaady.docx
 docs/Topic_Proposal_Assignment1.docx
+images/diagram.png
+images/diagram.svg
+index.html
 ```
 
 ## Results
